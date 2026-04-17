@@ -1,0 +1,30 @@
+# Node (backend + frontend)
+node_modules/
+dist/
+build/
+
+# Env files
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Testing
+coverage/
+
+# Vue / Vite
+dist-ssr
+*.local
+.eslintcache
+
+# TypeScript
+*.tsbuildinfo
